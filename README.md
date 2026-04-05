@@ -1,16 +1,21 @@
-# React + Vite
+# CompanyName | Leading Construction Solutions
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A premium, high-performance web application built for **CompanyName**, a premier construction firm delivering excellence in commercial, residential, and industrial projects. Based in **Dammam, Saudi Arabia**, CompanyName is dedicated to building the future with precision and innovation.
 
-Currently, two official plugins are available:
+## 🏗️ Project Overview
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+This website serves as the digital front for CompanyName, showcasing a diverse portfolio of infrastructure and building projects. It combines avant-garde UI design with a minimalist aesthetic to provide a high-end user experience.
 
-## React Compiler
+### Key Sections
+- **Home**: Dynamic hero section with key statistics and featured services.
+- **About**: Insights into the company's two-decade history, mission, and core values.
+- **Projects**: A categorization-ready portfolio showing commercial, residential, and industrial achievements.
+- **Contact**: Centralized contact information and location mapping for business inquiries.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Key Features
 
-## Expanding the ESLint configuration
+- **Avant-Garde UI**: Bespoke layouts with "Intentional Minimalism" for a premium look.
+- **Scroll Effects**: Custom `ScrollReveal` components for smooth, entrance-based animations.
+- **Fully Responsive**: Optimized for mobile, tablet, and desktop views with a focus on whitespace.
+- **Saudi Arabia Focused**: Tailored branding and contact details for the Dammam region.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
