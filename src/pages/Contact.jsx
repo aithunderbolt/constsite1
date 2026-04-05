@@ -92,12 +92,12 @@ export default function Contact() {
                     {item.href ? (
                       <a
                         href={item.href}
-                        className="text-dark-900 font-bold text-lg hover:text-primary-500 transition-colors"
+                        className="text-dark-900 font-bold text-lg hover:text-primary-500 transition-colors break-all"
                       >
                         {item.value}
                       </a>
                     ) : (
-                      <p className="text-dark-900 font-bold text-lg">
+                      <p className="text-dark-900 font-bold text-lg break-all">
                         {item.value}
                       </p>
                     )}
