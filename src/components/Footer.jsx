@@ -32,10 +32,10 @@ export default function Footer() {
           <div className="lg:col-span-1">
             <Link to="/" className="flex items-center gap-2 mb-6 group">
               <div className="w-10 h-10 rounded-lg overflow-hidden flex items-center justify-center bg-white shadow-lg shadow-black/20 group-hover:shadow-primary-500/20 group-hover:scale-105 transition-all duration-300">
-                <img src={logoUrl} alt="Company Logo" className="max-w-full max-h-full object-contain" />
+                <img src={logoUrl} alt="Oaaka Services Arabia Logo" className="max-w-full max-h-full object-contain" />
               </div>
               <span className="font-display font-bold text-xl text-white tracking-tight">
-                Company<span className="text-primary-500">Name</span>
+                Oaaka <span className="text-primary-500">Services Arabia</span>
               </span>
             </Link>
             <p className="text-dark-400 text-sm leading-relaxed mb-6">
@@ -113,10 +113,10 @@ export default function Footer() {
               <li className="flex items-center gap-4">
                 <HiOutlineMail className="text-primary-500 text-lg shrink-0" />
                 <a
-                  href="mailto:info@companyname.com"
+                  href="mailto:info@oaakaservicesarabia.com"
                   className="text-dark-400 hover:text-primary-400 transition-colors"
                 >
-                  info@companyname.com
+                  info@oaakaservicesarabia.com
                 </a>
               </li>
             </ul>
@@ -128,7 +128,7 @@ export default function Footer() {
       <div className="border-t border-dark-800">
         <div className="max-w-7xl mx-auto px-6 lg:px-12 py-6 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-dark-500 text-sm">
-            © {new Date().getFullYear()} CompanyName. All rights reserved.
+            © {new Date().getFullYear()} Oaaka Services Arabia. All rights reserved.
           </p>
           <div className="flex gap-6 text-sm text-dark-500">
             <a href="#" className="hover:text-primary-400 transition-colors">

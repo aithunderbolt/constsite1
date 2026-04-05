@@ -18,8 +18,8 @@ const contactInfo = [
   {
     icon: HiOutlineMail,
     label: "Email",
-    value: "info@companyname.com",
-    href: "mailto:info@companyname.com",
+    value: "info@oaakaservicesarabia.com",
+    href: "mailto:info@oaakaservicesarabia.com",
   },
   {
     icon: HiOutlinePhone,
@@ -134,7 +134,7 @@ export default function Contact() {
           <ScrollReveal>
             <div className="rounded-3xl overflow-hidden shadow-2xl bg-dark-100 h-96 flex items-center justify-center relative">
               <iframe
-                title="CompanyName Location"
+                title="Oaaka Services Arabia Location"
                 src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d114421.37894985223!2d50.046399432616465!3d26.332304901614264!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e49e64e5aaaf20d%3A0xeab5342a34651336!2xDammam%20Saudi%20Arabia!5e0!3m2!1sen!2sus!4v1700000000000!5m2!1sen!2sus"
                 className="absolute inset-0 w-full h-full border-0"
                 allowFullScreen

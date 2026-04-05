@@ -39,14 +39,14 @@ export default function Navbar() {
           {/* Logo */}
           <Link to="/" className="flex items-center gap-2 group">
             <div className="w-10 h-10 rounded-lg overflow-hidden flex items-center justify-center shadow-lg shadow-primary-500/30 group-hover:shadow-primary-500/50 transition-shadow duration-300 bg-white group-hover:scale-105">
-              <img src={logoUrl} alt="Company Logo" className="max-w-full max-h-full object-contain mix-blend-multiply" />
+              <img src={logoUrl} alt="Oaaka Services Arabia Logo" className="max-w-full max-h-full object-contain mix-blend-multiply" />
             </div>
             <span
               className={`font-display font-bold text-xl tracking-tight transition-colors duration-300 ${
                 scrolled ? "text-dark-900" : "text-white"
               }`}
             >
-              Company<span className="text-primary-500">Name</span>
+              Oaaka <span className="text-primary-500">Services Arabia</span>
             </span>
           </Link>
 
