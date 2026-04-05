@@ -6,6 +6,7 @@ import {
   FaTwitter,
 } from "react-icons/fa";
 import { HiOutlineMail, HiOutlinePhone, HiOutlineLocationMarker } from "react-icons/hi";
+import logoUrl from "../assets/logo.jpg";
 
 const quickLinks = [
   { name: "Home", path: "/" },
@@ -29,11 +30,9 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
           {/* Brand */}
           <div className="lg:col-span-1">
-            <Link to="/" className="flex items-center gap-2 mb-6">
-              <div className="w-10 h-10 bg-gradient-to-br from-primary-500 to-primary-700 rounded-lg flex items-center justify-center">
-                <span className="text-white font-display font-black text-lg">
-                  C
-                </span>
+            <Link to="/" className="flex items-center gap-2 mb-6 group">
+              <div className="w-10 h-10 rounded-lg overflow-hidden flex items-center justify-center bg-white shadow-lg shadow-black/20 group-hover:shadow-primary-500/20 group-hover:scale-105 transition-all duration-300">
+                <img src={logoUrl} alt="Company Logo" className="max-w-full max-h-full object-contain" />
               </div>
               <span className="font-display font-bold text-xl text-white tracking-tight">
                 Company<span className="text-primary-500">Name</span>

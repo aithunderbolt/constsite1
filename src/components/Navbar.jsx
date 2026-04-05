@@ -2,6 +2,7 @@ import { useState, useEffect } from "react";
 import { Link, NavLink, useLocation } from "react-router-dom";
 import { motion, AnimatePresence } from "framer-motion";
 import { HiOutlineMenuAlt3, HiX } from "react-icons/hi";
+import logoUrl from "../assets/logo.jpg";
 
 const navLinks = [
   { name: "Home", path: "/" },
@@ -37,10 +38,8 @@ export default function Navbar() {
         <div className="flex items-center justify-between h-20">
           {/* Logo */}
           <Link to="/" className="flex items-center gap-2 group">
-            <div className="w-10 h-10 bg-gradient-to-br from-primary-500 to-primary-700 rounded-lg flex items-center justify-center shadow-lg shadow-primary-500/30 group-hover:shadow-primary-500/50 transition-shadow duration-300">
-              <span className="text-white font-display font-black text-lg">
-                C
-              </span>
+            <div className="w-10 h-10 rounded-lg overflow-hidden flex items-center justify-center shadow-lg shadow-primary-500/30 group-hover:shadow-primary-500/50 transition-shadow duration-300 bg-white group-hover:scale-105">
+              <img src={logoUrl} alt="Company Logo" className="max-w-full max-h-full object-contain mix-blend-multiply" />
             </div>
             <span
               className={`font-display font-bold text-xl tracking-tight transition-colors duration-300 ${
