@@ -18,14 +18,14 @@ const contactInfo = [
   {
     icon: HiOutlineMail,
     label: "Email",
-    value: "info@oaakaservicesarabia.com",
-    href: "mailto:info@oaakaservicesarabia.com",
+    value: "oaakaconstructions@gmail.com",
+    href: "mailto:oaakaconstructions@gmail.com",
   },
   {
     icon: HiOutlinePhone,
     label: "Phone",
-    value: "+966 50 000 0000",
-    href: "tel:+966500000000",
+    value: "+966 55 841 4488",
+    href: "tel:+966558414488",
   },
   {
     icon: HiOutlineLocationMarker,
@@ -107,7 +107,7 @@ export default function Contact() {
             </div>
 
             {/* Social */}
-            <div className="flex flex-col items-center">
+            {/* <div className="flex flex-col items-center">
               <p className="text-dark-500 text-sm font-semibold tracking-wider uppercase mb-5">
                 Follow Us
               </p>
@@ -123,7 +123,7 @@ export default function Contact() {
                   </a>
                 ))}
               </div>
-            </div>
+            </div> */}
           </ScrollReveal>
         </div>
       </section>

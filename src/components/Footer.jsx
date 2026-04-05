@@ -42,7 +42,7 @@ export default function Footer() {
               Trusted construction partner delivering high-quality residential,
               commercial, and industrial projects with precision and excellence.
             </p>
-            <div className="flex gap-3">
+            {/* <div className="flex gap-3">
               {socialLinks.map((social) => (
                 <a
                   key={social.label}
@@ -53,7 +53,7 @@ export default function Footer() {
                   <social.icon className="text-dark-400 group-hover:text-white transition-colors text-sm" />
                 </a>
               ))}
-            </div>
+            </div> */}
           </div>
 
           {/* Quick Links */}
@@ -104,19 +104,19 @@ export default function Footer() {
               <li className="flex items-center gap-4">
                 <HiOutlinePhone className="text-primary-500 text-lg shrink-0" />
                 <a
-                  href="tel:+966500000000"
+                  href="tel:+966558414488"
                   className="text-dark-400 hover:text-primary-400 transition-colors"
                 >
-                  +966 50 000 0000
+                  +966 55 841 4488
                 </a>
               </li>
               <li className="flex items-center gap-4">
                 <HiOutlineMail className="text-primary-500 text-lg shrink-0" />
                 <a
-                  href="mailto:info@oaakaservicesarabia.com"
+                  href="mailto:oaakaconstructions@gmail.com"
                   className="text-dark-400 hover:text-primary-400 transition-colors"
                 >
-                  info@oaakaservicesarabia.com
+                  oaakaconstructions@gmail.com
                 </a>
               </li>
             </ul>
