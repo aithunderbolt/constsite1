@@ -37,7 +37,7 @@ export default function Home() {
         </div>
 
         {/* Content */}
-        <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 py-32">
+        <div className="relative z-10 max-w-7xl mx-auto px-8 lg:px-16 py-32">
           <div className="max-w-3xl">
             <motion.div
               initial={{ opacity: 0, x: -40 }}
@@ -119,7 +119,7 @@ export default function Home() {
 
       {/* ── Services ── */}
       <section className="py-24 bg-dark-50">
-        <div className="max-w-7xl mx-auto px-6 lg:px-8">
+        <div className="max-w-7xl mx-auto px-8 lg:px-16">
           <ScrollReveal className="text-center mb-16">
             <span className="text-primary-500 font-semibold text-sm tracking-widest uppercase">
               What We Do
@@ -143,7 +143,7 @@ export default function Home() {
 
       {/* ── Why Choose Us ── */}
       <section className="py-24 bg-white">
-        <div className="max-w-7xl mx-auto px-6 lg:px-8">
+        <div className="max-w-7xl mx-auto px-8 lg:px-16">
           <ScrollReveal className="text-center mb-16">
             <span className="text-primary-500 font-semibold text-sm tracking-widest uppercase">
               Our Strengths
@@ -161,9 +161,9 @@ export default function Home() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: i * 0.12 }}
-                className="group text-center p-8 rounded-2xl bg-dark-50 hover:bg-gradient-to-br hover:from-primary-500 hover:to-primary-700 transition-all duration-500 cursor-default"
+                className="group text-center p-10 rounded-3xl bg-dark-50 hover:bg-gradient-to-br hover:from-primary-500 hover:to-primary-700 transition-all duration-500 cursor-default"
               >
-                <div className="w-16 h-16 mx-auto bg-primary-100 group-hover:bg-white/20 rounded-2xl flex items-center justify-center mb-5 transition-colors duration-500">
+                <div className="w-16 h-16 mx-auto bg-primary-100 group-hover:bg-white/20 rounded-2xl flex items-center justify-center mb-6 transition-colors duration-500">
                   <stat.icon className="text-2xl text-primary-500 group-hover:text-white transition-colors duration-500" />
                 </div>
                 <div className="font-display text-4xl font-black text-dark-900 group-hover:text-white mb-2 transition-colors duration-500">
@@ -180,7 +180,7 @@ export default function Home() {
 
       {/* ── Featured Projects ── */}
       <section className="py-24 bg-dark-50">
-        <div className="max-w-7xl mx-auto px-6 lg:px-8">
+        <div className="max-w-7xl mx-auto px-8 lg:px-16">
           <ScrollReveal className="text-center mb-16">
             <span className="text-primary-500 font-semibold text-sm tracking-widest uppercase">
               Portfolio
@@ -218,7 +218,7 @@ export default function Home() {
         <div className="absolute top-0 right-0 w-96 h-96 bg-primary-500/10 rounded-full blur-3xl -translate-y-1/2 translate-x-1/2" />
         <div className="absolute bottom-0 left-0 w-72 h-72 bg-primary-500/8 rounded-full blur-3xl translate-y-1/2 -translate-x-1/2" />
 
-        <div className="relative z-10 max-w-4xl mx-auto px-6 lg:px-8 text-center">
+        <div className="relative z-10 max-w-4xl mx-auto px-8 lg:px-16 text-center">
           <ScrollReveal>
             <span className="text-primary-400 font-semibold text-sm tracking-widest uppercase">
               Start Your Project

@@ -37,7 +37,7 @@ export default function About() {
           />
         </div>
         <div className="absolute inset-0 bg-gradient-to-b from-dark-900/80 to-dark-900" />
-        <div className="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 text-center">
+        <div className="relative z-10 max-w-7xl mx-auto px-8 lg:px-16 text-center">
           <motion.span
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -58,7 +58,7 @@ export default function About() {
 
       {/* ── Story ── */}
       <section className="py-24 bg-white">
-        <div className="max-w-7xl mx-auto px-6 lg:px-8">
+        <div className="max-w-7xl mx-auto px-8 lg:px-16">
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
             {/* Images */}
             <ScrollReveal direction="left" className="relative">
@@ -132,7 +132,7 @@ export default function About() {
 
       {/* ── Third image row ── */}
       <section className="bg-dark-50">
-        <div className="max-w-7xl mx-auto px-6 lg:px-8 py-16">
+        <div className="max-w-7xl mx-auto px-8 lg:px-16 py-16">
           <ScrollReveal>
             <div className="rounded-2xl overflow-hidden shadow-xl">
               <img
@@ -165,7 +165,7 @@ export default function About() {
                 whileInView={{ opacity: 1, y: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.5, delay: i * 0.15 }}
-                className="group text-center p-8 rounded-2xl bg-dark-50 hover:bg-dark-900 transition-all duration-500"
+                className="group text-center p-10 rounded-3xl bg-dark-50 hover:bg-dark-900 transition-all duration-500"
               >
                 <div className="w-16 h-16 mx-auto bg-primary-100 group-hover:bg-primary-500 rounded-2xl flex items-center justify-center mb-6 transition-colors duration-500">
                   <v.icon className="text-2xl text-primary-500 group-hover:text-white transition-colors duration-500" />

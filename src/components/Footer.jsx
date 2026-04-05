@@ -25,18 +25,18 @@ export default function Footer() {
   return (
     <footer className="bg-dark-900 text-dark-300">
       {/* Main footer */}
-      <div className="max-w-7xl mx-auto px-6 lg:px-8 py-16">
+      <div className="max-w-7xl mx-auto px-6 lg:px-12 py-20">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
           {/* Brand */}
           <div className="lg:col-span-1">
             <Link to="/" className="flex items-center gap-2 mb-6">
               <div className="w-10 h-10 bg-gradient-to-br from-primary-500 to-primary-700 rounded-lg flex items-center justify-center">
                 <span className="text-white font-display font-black text-lg">
-                  B
+                  C
                 </span>
               </div>
               <span className="font-display font-bold text-xl text-white tracking-tight">
-                Build<span className="text-primary-500">Craft</span>
+                Company<span className="text-primary-500">Name</span>
               </span>
             </Link>
             <p className="text-dark-400 text-sm leading-relaxed mb-6">
@@ -96,28 +96,28 @@ export default function Footer() {
               Contact Info
             </h4>
             <ul className="space-y-4 text-sm">
-              <li className="flex items-start gap-3">
+              <li className="flex items-start gap-4">
                 <HiOutlineLocationMarker className="text-primary-500 text-lg mt-0.5 shrink-0" />
                 <span className="text-dark-400">
-                  123 Construction Avenue, Business City
+                  Dammam, Saudi Arabia
                 </span>
               </li>
-              <li className="flex items-center gap-3">
+              <li className="flex items-center gap-4">
                 <HiOutlinePhone className="text-primary-500 text-lg shrink-0" />
                 <a
-                  href="tel:+15551234567"
+                  href="tel:+966500000000"
                   className="text-dark-400 hover:text-primary-400 transition-colors"
                 >
-                  +1 (555) 123-4567
+                  +966 50 000 0000
                 </a>
               </li>
-              <li className="flex items-center gap-3">
+              <li className="flex items-center gap-4">
                 <HiOutlineMail className="text-primary-500 text-lg shrink-0" />
                 <a
-                  href="mailto:info@buildcraft.com"
+                  href="mailto:info@companyname.com"
                   className="text-dark-400 hover:text-primary-400 transition-colors"
                 >
-                  info@buildcraft.com
+                  info@companyname.com
                 </a>
               </li>
             </ul>
@@ -127,9 +127,9 @@ export default function Footer() {
 
       {/* Bottom bar */}
       <div className="border-t border-dark-800">
-        <div className="max-w-7xl mx-auto px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-4">
+        <div className="max-w-7xl mx-auto px-6 lg:px-12 py-6 flex flex-col sm:flex-row items-center justify-between gap-4">
           <p className="text-dark-500 text-sm">
-            © {new Date().getFullYear()} BuildCraft. All rights reserved.
+            © {new Date().getFullYear()} CompanyName. All rights reserved.
           </p>
           <div className="flex gap-6 text-sm text-dark-500">
             <a href="#" className="hover:text-primary-400 transition-colors">

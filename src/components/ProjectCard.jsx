@@ -23,7 +23,7 @@ export default function ProjectCard({ project, index = 0 }) {
       </div>
 
       {/* Content */}
-      <div className="p-6">
+      <div className="p-8">
         <h3 className="font-display text-xl font-bold text-dark-900 mb-3 group-hover:text-primary-600 transition-colors duration-300">
           {project.title}
         </h3>

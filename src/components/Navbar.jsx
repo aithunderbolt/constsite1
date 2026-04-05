@@ -39,7 +39,7 @@ export default function Navbar() {
           <Link to="/" className="flex items-center gap-2 group">
             <div className="w-10 h-10 bg-gradient-to-br from-primary-500 to-primary-700 rounded-lg flex items-center justify-center shadow-lg shadow-primary-500/30 group-hover:shadow-primary-500/50 transition-shadow duration-300">
               <span className="text-white font-display font-black text-lg">
-                B
+                C
               </span>
             </div>
             <span
@@ -47,12 +47,12 @@ export default function Navbar() {
                 scrolled ? "text-dark-900" : "text-white"
               }`}
             >
-              Build<span className="text-primary-500">Craft</span>
+              Company<span className="text-primary-500">Name</span>
             </span>
           </Link>
 
           {/* Desktop nav */}
-          <div className="hidden md:flex items-center gap-1">
+          <div className="hidden md:flex items-center gap-6">
             {navLinks.map((link) => (
               <NavLink
                 key={link.path}

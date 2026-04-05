@@ -40,14 +40,7 @@
   --color-dark-950: #020617;
 }
 
-/* Global resets */
-*,
-*::before,
-*::after {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
-}
+
 
 html {
   scroll-behavior: smooth;
